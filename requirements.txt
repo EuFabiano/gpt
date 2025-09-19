@@ -1,0 +1,9 @@
+pandas
+numpy
+dash==2.14.2
+dash-bootstrap-components
+plotly
+openpyxl
+xlsxwriter
+fpdf2
+Unidecode
